@@ -8,7 +8,7 @@ UFABC · Codificação de Sinais Multimídia · 2026.3
 
 A galeria reúne **13 vídeos, 37 min 33 s e 1,92 GB**. As cópias de distribuição usam H.264 High em 1920 × 1080 e AAC estéreo a 48 kHz. A captação FOA original registra quatro canais. A mixagem para reprodução usa dois.
 
-[Apresentação da equipe (PowerPoint)](https://docs.google.com/presentation/d/1lHkp7imBR8hN_2OHb-HV-DqtSroc0IfZ/edit) · [Guia de áudio](https://docs.google.com/document/d/1DBPIPnVsU8mwOPu6UGoh0XFPIaa313FHr1RkS_qxC7o/edit) · [Legendas, guias e CSV (ZIP)](https://drive.google.com/file/d/1kCCjl9x-F0NfG4siha9L4gMshmLdkTEK/view?usp=drivesdk)
+[Apresentar no navegador](https://docs.google.com/presentation/d/1mYUUthKaXmqdvUrfFlEDdc-3hlo5fQkxm9wqOXOTy38/present) · [Apresentação da equipe (PowerPoint)](https://docs.google.com/presentation/d/1lHkp7imBR8hN_2OHb-HV-DqtSroc0IfZ/edit) · [Guia de áudio](https://docs.google.com/document/d/1DBPIPnVsU8mwOPu6UGoh0XFPIaa313FHr1RkS_qxC7o/edit) · [Legendas, guias e CSV (ZIP)](https://drive.google.com/file/d/1kCCjl9x-F0NfG4siha9L4gMshmLdkTEK/view?usp=drivesdk)
 
 ## Medidas das 13 produções
 
@@ -32,7 +32,7 @@ Cada título abre a cópia de distribuição. A taxa de bits inclui áudio, víd
 
 O [master de Entrevistas](https://drive.google.com/file/d/1_I452SK5Y254SrkjIjLPO9JiXk2GxqaG/view) tem 4.027,1 MB. A cópia de distribuição preserva os 19.237 quadros e reduz o tamanho em 77,2%.
 
-O pacote inclui faixas SRT editoriais para Entrevistas, Compilado FOA, Vozes do evento e Soluções em Estoque. A abertura do Compilado tem uma fala sem transcrição confirmada. Para os outros nove vídeos, há resumos temporizados, sem transcrição integral. Se o texto já estiver gravado na imagem, desative a legenda externa para evitar sobreposição.
+O pacote inclui 13 faixas SRT em revisão na pasta Legendas_em_revisao, quatro faixas editoriais anteriores e nove guias de cenas. Os 658 blocos das novas faixas estão em ordem e dentro da duração dos respectivos vídeos. Algumas falas sobrepostas, sobretudo no início do Compilado, ainda precisam de revisão humana. Se o texto já estiver gravado na imagem, desative a legenda externa para evitar sobreposição.
 
 ## Objetivos
 
@@ -72,7 +72,7 @@ A proximidade da lapela favorece a entrevista individual. A captação ambiental
 
 ## Navegação
 
-No Google Sites, use Tab e Shift+Tab para percorrer os links. Pressione Enter para abrir um vídeo ou expandir os dados históricos do gráfico. Para reproduzir os trechos incorporados aos slides, baixe o arquivo e abra-o no PowerPoint. A versão local em index.html é anterior à revisão.
+No Google Sites, use Tab e Shift+Tab para percorrer os links. Pressione Enter para abrir um vídeo ou expandir os dados históricos do gráfico. A apresentação abre no navegador. Use as setas para mudar de slide e clique nos vídeos para iniciar a reprodução, se necessário. No slide 6, assista a um trecho de cada vez. A versão local em index.html é anterior à revisão.
 
 ## Equipe dos laboratórios de CSM
 
